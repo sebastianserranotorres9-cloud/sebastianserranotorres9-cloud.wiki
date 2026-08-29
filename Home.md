@@ -4,7 +4,7 @@ Aqui podras encontrar todas las secciones para poder implementar tu proyecto de 
 
 ## Indice de Navegación 
 
-[Explicación de proyecto](/proyecto.md)
+[Explicación de proyecto](/proyecto)
 [Arquitectura](./Arquitectura)
 [Documentacion](./Documentación)
 [Presentación](./Pagina-de-presentación)
