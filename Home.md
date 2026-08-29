@@ -5,3 +5,5 @@ Aqui podras encontrar todas las secciones para poder implementar tu proyecto de 
 ## Indice de Navegación 
 
 [Explicación de proyecto](/proyecto.md)
+[Arquitectura](.Arquitectura)
+[Documentacion](.Documentación)
