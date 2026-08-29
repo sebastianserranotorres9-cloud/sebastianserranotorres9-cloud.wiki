@@ -7,4 +7,4 @@ Aqui podras encontrar todas las secciones para poder implementar tu proyecto de 
 [Explicación de proyecto](/proyecto.md)
 [Arquitectura](.Arquitectura)
 [Documentacion](.Documentación)
-[Presentación](.Pagina de presentación)
+[Presentación](.Pagina-de-presentación)
